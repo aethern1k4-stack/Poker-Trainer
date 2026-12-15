@@ -9,12 +9,12 @@ for h in hands :
     assert fast7(h) == nonstandard7(h)
 print("match")
 
-start = time.perf_counter
+start = time.perf_counter()
 for h in hands: nonstandard7(h)
-s_time = time.perf_counter - start
+s_time = time.perf_counter() - start
 
-start = time.perf_counter
+start = time.perf_counter()
 for h in hands: fast7(h)
-f_time = time.perf_counter - start
+f_time = time.perf_counter() - start
 
-print("original is ", s_time, "updatee is ", f_time ,"." ,s_time-f_time, " much faster")
+print("original is ", s_time, "updatee is ", f_time ,"." ,s_time/f_time, " times faster")

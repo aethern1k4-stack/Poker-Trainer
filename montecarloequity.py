@@ -1,5 +1,6 @@
 import random
 from evaluato import parse, nonstandard7
+from lookup import fast7
 
 SUITS = "shcd"
 
