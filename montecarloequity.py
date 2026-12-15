@@ -1,13 +1,12 @@
 import random
 from evaluato import parse, nonstandard7
 
-SUITS = ["s","h","c","d"]
+SUITS = "shcd"
 
 def fulldeck():
     return[(rank,suit) for rank in range(2, 15) for suit in SUITS]
 
-def montequity(hole,boards,opponents,):
-    trials=10000
+def montequity(hole,boards,opponents,trials=10000):
     knowncards = hole+boards
     deck = [c for c in fulldeck() if c not in knowncards]
     wins= 0
@@ -18,18 +17,19 @@ def montequity(hole,boards,opponents,):
     for _ in range(trials):
         drawn=random.sample(deck, missing +2*opponents )
         fboard = boards + drawn[:missing]
-        rest = drawn[:missing]
+        rest = drawn[missing:]
 
         mainh= nonstandard7(hole+fboard)
-        bestenemy = max(nonstandard7(rest[2*i:2*1+2]+fboard) for i in range(opponents))
+        bestenemy = max(nonstandard7(rest[2*i:2*i+2]+fboard) for i in range(opponents))
         if mainh > bestenemy :
             wins = wins +1
         if mainh == bestenemy :
             draws = draws +1
 
-        return wins/trials,draws/ trials, 1-(draws+wins) /trials
+
+    return wins/trials,draws/ trials, 1-(draws+wins) /trials
 
 
-hole = [parse(c) for c in "As Ad".split()]
+hole = [parse(c) for c in "As Ah".split()]
 boards=[]
 print(montequity(hole,boards,opponents=1))
