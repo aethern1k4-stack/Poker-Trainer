@@ -6,7 +6,7 @@ SUITS = "shcd"
 def fulldeck():
     return[(rank,suit) for rank in range(2, 15) for suit in SUITS]
 
-def montequity(hole,boards,opponents,trials=1000000):
+def montequity(hole,boards,opponents,trials=100000):
     knowncards = hole+boards
     deck = [c for c in fulldeck() if c not in knowncards]
     wins= 0
@@ -33,3 +33,9 @@ def montequity(hole,boards,opponents,trials=1000000):
 hole = [parse(c) for c in "As Ah".split()]
 boards=[]
 print(montequity(hole,boards,opponents=1))
+
+
+#takes 2 seconds to do 10000 iterations
+#takes 20 seconds to do 100000 iterations
+#takes undefinably long for 1000000 iterations i didnt count
+#all above measures are approximate
