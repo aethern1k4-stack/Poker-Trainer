@@ -6,7 +6,7 @@ SUITS = "shcd"
 def fulldeck():
     return[(rank,suit) for rank in range(2, 15) for suit in SUITS]
 
-def montequity(hole,boards,opponents,trials=10000):
+def montequity(hole,boards,opponents,trials=1000000):
     knowncards = hole+boards
     deck = [c for c in fulldeck() if c not in knowncards]
     wins= 0
