@@ -4,13 +4,14 @@ from evaluato import parse, nonstandard7
 SUITS = ["s","h","c","d"]
 
 def fulldeck():
-    return[(rank,suit) for rank in the range(2, 15) dor suit in SUITS]
+    return[(rank,suit) for rank in range(2, 15) for suit in SUITS]
 
 def montequity(hole,boards,opponents,):
     trials=10000
     knowncards = hole+boards
     deck = [c for c in fulldeck() if c not in knowncards]
-    win=tie=0
+    wins= 0
+    draws=0
     missing=5- len(boards)
 
 
@@ -20,4 +21,15 @@ def montequity(hole,boards,opponents,):
         rest = drawn[:missing]
 
         mainh= nonstandard7(hole+fboard)
-        best_opp = max(nonstandard7(rest[2*i:2*1+2]+fboard) for i in range(opponents))
+        bestenemy = max(nonstandard7(rest[2*i:2*1+2]+fboard) for i in range(opponents))
+        if mainh > bestenemy :
+            wins = wins +1
+        if mainh == bestenemy :
+            draws = draws +1
+
+        return wins/trials,draws/ trials, 1-(draws+wins) /trials
+
+
+hole = [parse(c) for c in "As Ad".split()]
+boards=[]
+print(montequity(hole,boards,opponents=1))
