@@ -26,5 +26,10 @@ for ranks in combinations(range(-14, 1 ,-1),5):
 def fast7(cards):
     for suit in "hsdc":
         suitedup = [r for r, s in cards if s==suit]    #<------ did u catch the ref
-        if len (suitedup) ==5:
-            suitedup.sort(reverse=False)
+        if len (suitedup) >= 5:
+            suitedup.sort(reverse=True)
+            return max(FLUSH[c] for c in combinations(suitedup, 5))
+    ranks=tuple(sorted(r for r, s in cards), reverse=True)
+    if ranks not in CACHE:
+        CACHE[ranks] =max(NOTFLUSH[c] for c in combinations(ranks, 5))
+    return CACHE[ranks]
