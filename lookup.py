@@ -33,5 +33,3 @@ def fast7(cards):
     if ranks not in CACHE:
         CACHE[ranks] =max(NOTFLUSH[c] for c in combinations(ranks, 5))
     return CACHE[ranks]
-
-print(len(FLUSH),len(NOTFLUSH))

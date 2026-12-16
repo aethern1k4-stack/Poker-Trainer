@@ -1,5 +1,5 @@
 import random
-from evaluato import parse, nonstandard7
+from evaluato import parse
 from lookup import fast7
 
 SUITS = "shcd"
@@ -20,8 +20,8 @@ def montequity(hole,boards,opponents,trials=100000):
         fboard = boards + drawn[:missing]
         rest = drawn[missing:]
 
-        mainh= nonstandard7(hole+fboard)
-        bestenemy = max(nonstandard7(rest[2*i:2*i+2]+fboard) for i in range(opponents))
+        mainh= fast7(hole+fboard)
+        bestenemy = max(fast7(rest[2*i:2*i+2]+fboard) for i in range(opponents))
         if mainh > bestenemy :
             wins = wins +1
         if mainh == bestenemy :
@@ -31,10 +31,14 @@ def montequity(hole,boards,opponents,trials=100000):
     return wins/trials,draws/ trials, 1-(draws+wins) /trials
 
 
-hole = [parse(c) for c in "As Ah".split()]
-boards=[]
-print(montequity(hole,boards,opponents=1))
+def cardinput(prompt):
+    text=input(prompt).lower()
+    return [parse(c) for c in text.split()]
 
+def main():
+    hole = cardinput("Your cards ( e.g. As Kh):  ")
+    boards = cardinput("Board cards, or press Enter if none on za board:  ")
+    opponents = cardinput(int("How many opponents:  "))
 
 #takes 2 seconds to do 10000 iterations
 #takes 20 seconds to do 100000 iterations
