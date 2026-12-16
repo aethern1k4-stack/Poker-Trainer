@@ -39,6 +39,18 @@ def main():
     hole = cardinput("Your cards ( e.g. As Kh):  ")
     boards = cardinput("Board cards, or press Enter if none on za board:  ")
     opponents = cardinput(int("How many opponents:  "))
+    allcards = hole +boards
+    if len(hole)!=2 or len (boards)>5 or len(set(allcards)) != len(allcards):
+        print("Check u have the right cards: 2 hole, 5 board with no repeats.")
+        return
+    win, tie, lose = montequity(hole, boards, opponents, trials = 200000)
+    print(f"Win: {win*100:.1f}%  Draw: {tie*100:.1f}%  Loss: {lose*100:.1f}")
+
+if __name__ == "__main__":
+    main()
+
+
+
 
 #takes 2 seconds to do 10000 iterations
 #takes 20 seconds to do 100000 iterations
