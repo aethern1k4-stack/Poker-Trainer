@@ -4,8 +4,8 @@ from itertools import combinations
 cardranks = ["2","3","4","5","6","7","8","9","T","J","Q","K","A"]
 
 def parse(inptext):
-    RANK = cardranks.index(inptext[0]) + 2
-    return( RANK, inptext[1])
+    RANK = cardranks.index(inptext[0].upper()) + 2
+    return( RANK, inptext[0])
 
 
 def standard(cardsin):

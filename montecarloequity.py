@@ -33,18 +33,26 @@ def montequity(hole,boards,opponents,trials=100000):
 
 def cardinput(prompt):
     text=input(prompt).lower()
-    return [parse(c) for c in text.split()]
+    cards = []
+    for word in text.split():
+        if len(word) != 2 or word[0].upper() not in cardranks or word[1]not in "shdc":
+            print(word, "hallo")
+            return None
+        cards.append(parse(word))
+    return cards 
 
 def main():
     hole = cardinput("Your cards ( e.g. As Kh):  ")
     boards = cardinput("Board cards, or press Enter if none on za board:  ")
-    opponents = cardinput(int("How many opponents:  "))
+    if hole is None or boards is None:
+        return
+    opponents = int(input("How many opponents:  "))
     allcards = hole +boards
     if len(hole)!=2 or len (boards)>5 or len(set(allcards)) != len(allcards):
         print("Check u have the right cards: 2 hole, 5 board with no repeats.")
         return
     win, tie, lose = montequity(hole, boards, opponents, trials = 200000)
-    print(f"Win: {win*100:.1f}%  Draw: {tie*100:.1f}%  Loss: {lose*100:.1f}")
+    print(f"Win: {win*100:.1f}%  Draw: {tie*100:.1f}%  Loss: {lose*100:.1f}%")
 
 if __name__ == "__main__":
     main()
