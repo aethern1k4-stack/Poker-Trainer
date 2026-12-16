@@ -1,5 +1,5 @@
 import random
-from evaluato import parse
+from evaluato import parse, cardranks
 from lookup import fast7
 
 SUITS = "shcd"
