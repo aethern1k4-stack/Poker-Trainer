@@ -19,4 +19,4 @@ assert handst(hand("As Kh 9c 5h 2s")) == handst(hand("Ad Kc 9d 5s 2c"))
 
 print("yaya survived da tests.")
 
-#tested it and tests passed and will add more complicated tests later.
+#tested it and tests passed and will add more complicated tests later.q

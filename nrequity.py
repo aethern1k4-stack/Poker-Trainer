@@ -1,0 +1,76 @@
+import random
+from lookup import fast7
+from itertools import combinations , combinations_with_replacement
+from montecarloequity import fulldeck ,cardinput
+
+def handcalss(combo):
+    (r1, s1),(r2, s2) =combo
+    return(max(r1, r2), min(r1,r2), s1 ==s2)
+
+def rbuilder(trials = 3000):
+    combos =list(combinations(fulldeck(), 2))
+    stregnth = {}
+    for combo in combos:
+        key= handcalss(combo)
+        if key not in stregnth:
+            stregnth[key] = vsrandom(combo, trials)
+    combo.sort(key=lambda c: stregnth[handcalss(c)], reverse =True)
+    return combos
+    
+
+def hanfpicker(hands, used):
+    for _ in range (50):
+        h = random.choice(hands)
+        if  h[0] not in used and h[1] not in used:
+            return h
+    return None
+
+def requity(hole, boards, opponenet_range, opponents, trials=1000000):
+    known = hole + boards
+    deck = [c for c in fulldeck() if c not in known]
+    hands = [h for h in opponenet_range if h[0] not in known and h[1] not in known]
+    missing = 5- len(boards)
+    wins = draws = countedtrialsusable = 0
+    for _ in range(trials):
+        drawn= random.sample(deck, missing)
+        fboard = boards +drawn
+        usedc = set(known +drawn)
+        enemy =[]
+        for seat in range(opponents):
+            h = hanfpicker(hands, usedc)
+            if h is None:
+                break
+            usedc.add(h[1])
+            usedc.add(h[0])
+            enemy.append(list(h))
+        if len(enemy) < opponents:
+            continue
+        counted = counted + 1
+        mine = fast7(hole + fboard)
+        best = max(fast7(e+fboard) for e in enemy)
+        if mine > best:
+            wins = wins+1
+        if best > mine:
+            loss = loss +1
+        if best == mine:
+            draws = draws + 1
+    return wins/counted ,draws/counted, 1- (wins+draws)/counted
+
+
+def main():
+    hole = cardinput("Your cards in the form Ah ks  :")
+    boards= cardinput("Enter your board cards or enter if 0  :")
+    if hole is None or boards is None:
+        return
+    opponents = int(input("How many opponents  :"))
+    percent =float(input("Players on play the top ____% of hands  :"))
+    allcards =hole +boards
+    if len (hole) != 2:
+        return
+    if len(boards) > 5 or len(boards )< 0 or len(boards) == 1 or len(boards) == 2:
+        return
+    if len(set(allcards)) != len(allcards):
+        return
+    print("ranking da hands pls wait.")
+    ranking = rbuilder()
+    opprange = toprange
