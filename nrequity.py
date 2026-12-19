@@ -7,6 +7,21 @@ def handcalss(combo):
     (r1, s1),(r2, s2) =combo
     return(max(r1, r2), min(r1,r2), s1 ==s2)
 
+def vsrandom(hands, trials):
+    deck =[ c for c in fulldeck() if c not in hands]
+    score = 0
+    for _ in range (trials):
+        drawn= random.sample(deck, 7)
+        board = drawn [:5]
+        opp =drawn[5:]
+        a =fast7(list(hands)+board)
+        b =fast7(opp+board)
+        if a> b:
+            score =score+1
+        if a==b:
+            score = score +1
+    return score/trials
+
 def rbuilder(trials = 3000):
     combos =list(combinations(fulldeck(), 2))
     stregnth = {}
@@ -14,9 +29,13 @@ def rbuilder(trials = 3000):
         key= handcalss(combo)
         if key not in stregnth:
             stregnth[key] = vsrandom(combo, trials)
-    combo.sort(key=lambda c: stregnth[handcalss(c)], reverse =True)
+    combos.sort(key=lambda c: stregnth[handcalss(c)], reverse =True)
     return combos
-    
+
+def toprange(ranking, percent):
+    count = int(len(ranking)*percent/100)
+    return ranking[:count]
+
 
 def hanfpicker(hands, used):
     for _ in range (50):
@@ -30,7 +49,7 @@ def requity(hole, boards, opponenet_range, opponents, trials=1000000):
     deck = [c for c in fulldeck() if c not in known]
     hands = [h for h in opponenet_range if h[0] not in known and h[1] not in known]
     missing = 5- len(boards)
-    wins = draws = countedtrialsusable = 0
+    wins = draws = counted = 0
     for _ in range(trials):
         drawn= random.sample(deck, missing)
         fboard = boards +drawn
@@ -50,8 +69,6 @@ def requity(hole, boards, opponenet_range, opponents, trials=1000000):
         best = max(fast7(e+fboard) for e in enemy)
         if mine > best:
             wins = wins+1
-        if best > mine:
-            loss = loss +1
         if best == mine:
             draws = draws + 1
     return wins/counted ,draws/counted, 1- (wins+draws)/counted
@@ -73,4 +90,10 @@ def main():
         return
     print("ranking da hands pls wait.")
     ranking = rbuilder()
-    opprange = toprange
+    opprange = toprange(ranking, percent)
+    win , tie ,lose=requity(hole,boards, opprange, opponents)
+    print(f"Win: {win:.f}%, Loss: {lose:.f}%, Draw: {tie:.f}% ")
+
+
+if __name__ == "__main__":
+    main()
