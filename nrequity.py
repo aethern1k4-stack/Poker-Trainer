@@ -92,8 +92,7 @@ def main():
     ranking = rbuilder()
     opprange = toprange(ranking, percent)
     win , tie ,lose=requity(hole,boards, opprange, opponents)
-    print(f"Win: {win:.f}%, Loss: {lose:.f}%, Draw: {tie:.f}% ")
-
+    print(f"Win: {win:.2f}%, Loss: {lose:.2f}%, Draw: {tie:.2f}% ")
 
 if __name__ == "__main__":
     main()
