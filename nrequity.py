@@ -94,5 +94,6 @@ def main():
     win , tie ,lose=requity(hole,boards, opprange, opponents)
     print(f"Win: {win:.2f}%, Loss: {lose:.2f}%, Draw: {tie:.2f}% ")
 
+
 if __name__ == "__main__":
     main()
