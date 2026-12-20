@@ -33,7 +33,7 @@ def loadr():
         with open(RFile, "r") as y:
             data = json.load(y)
         return[((r1,s1),(r2,s2))for (r1,s1),(r2,s2)in data]
-    ranking = loadr()
+    ranking = rbuilder()
     with open(RFile, "w") as y:
         json.dump(ranking, y)
     return ranking
@@ -105,7 +105,7 @@ def main():
     if len(set(allcards)) != len(allcards):
         return
     print("ranking da hands pls wait.")
-    ranking = rbuilder()
+    ranking = loadr()
     opprange = toprange(ranking, percent)
     win , tie ,lose=requity(hole,boards, opprange, opponents)
     print(f"Win: {win:.3f}%, Loss: {lose:.3f}%, Draw: {tie:.3f}% ")
