@@ -26,12 +26,14 @@ def vsrandom(hands, trials):
         if a==b:
             score = score +1
     return score/trials
+
+
 def loadr():
     if RFile.exists():
         with open(RFile, "r") as y:
             data = json.load(y)
         return[((r1,s1),(r2,s2))for (r1,s1),(r2,s2)in data]
-    ranking = rbuilder()
+    ranking = loadr()
     with open(RFile, "w") as y:
         json.dump(ranking, y)
     return ranking
