@@ -2,6 +2,11 @@ import random
 from lookup import fast7
 from itertools import combinations , combinations_with_replacement
 from montecarloequity import fulldeck ,cardinput
+import json
+from pathlib import Path
+
+RFile=Path(__file__).with_name("ranking.json")
+
 
 def handcalss(combo):
     (r1, s1),(r2, s2) =combo
@@ -21,6 +26,15 @@ def vsrandom(hands, trials):
         if a==b:
             score = score +1
     return score/trials
+def loadr():
+    if RFile.exists():
+        with open(RFile, "r") as y:
+            data = json.load(y)
+        return[((r1,s1),(r2,s2))for (r1,s1),(r2,s2)in data]
+    ranking = rbuilder()
+    with open(RFile, "w") as y:
+        json.dump(ranking, y)
+    return ranking
 
 def rbuilder(trials = 3000):
     combos =list(combinations(fulldeck(), 2))
