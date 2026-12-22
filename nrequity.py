@@ -36,11 +36,11 @@ def exactq(hole ,boards, opp_range):
     wins =draws = total = 0
     for extra in combinations(deck,missing):
         fboard = boards +list(extra)
-        mine = fast7(hole +boards)
+        mine = fast7(hole + fboard)
         for h in hands:
             if h[0] in extra or h[1] in extra:
                 continue
-            total =+1
+            total += 1
             theirc = fast7(list(h) + fboard)
             if mine > theirc:
                 wins += 1
@@ -136,7 +136,7 @@ def main():
     else:
         win, tie ,lose = requity(hole, boards, opprange, opponents)
         print("(estimate)")
-    print(f"Win: {win:.3f}%, Loss: {lose:.3f}%, Draw: {tie:.3f}% ")
+    print(f"Win: {win*100:.3f}%, Loss: {lose*100:.3f}%, Draw: {tie*100:.3f}% ")
 
 
 if __name__ == "__main__":
