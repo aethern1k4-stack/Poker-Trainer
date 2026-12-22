@@ -28,6 +28,29 @@ def vsrandom(hands, trials):
     return score/trials
 
 
+def exactq(hole ,boards, opp_range):
+    known =hole +boards
+    deck = [c for c in fulldeck() if c not in known]
+    hands = [h for h in opp_range if h[0] not in known and h[1] not in known]
+    missing = 5 - len(boards)
+    wins =draws = total = 0
+    for extra in combinations(deck,missing):
+        fboard = boards +list(extra)
+        mine = fast7(hole +boards)
+        for h in hands:
+            if h[0] in extra or h[1] in extra:
+                continue
+            total =+1
+            theirc = fast7(list(h) + fboard)
+            if mine > theirc:
+                wins += 1
+            if mine == theirc:
+                draws = draws +1
+    return wins/total, draws/total, 1 - (wins + draws), total
+
+
+
+
 def loadr():
     if RFile.exists():
         with open(RFile, "r") as y:
@@ -107,7 +130,12 @@ def main():
     print("ranking da hands pls wait.")
     ranking = loadr()
     opprange = toprange(ranking, percent)
-    win , tie ,lose=requity(hole,boards, opprange, opponents)
+    if opponents == 1 and len(boards)  >= 3:
+        win, tie, lose = exactq(hole, boards, opprange)
+        print("(excat)")
+    else:
+        win, tie ,lose = requity(hole, boards, opprange, opponents)
+        print("(estimate)")
     print(f"Win: {win:.3f}%, Loss: {lose:.3f}%, Draw: {tie:.3f}% ")
 
 
