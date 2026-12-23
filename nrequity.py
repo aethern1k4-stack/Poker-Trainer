@@ -24,7 +24,7 @@ def vsrandom(hands, trials):
         if a> b:
             score =score+1
         if a==b:
-            score = score +1
+            score = score +0.5
     return score/trials
 
 
