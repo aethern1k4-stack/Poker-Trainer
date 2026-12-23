@@ -147,8 +147,16 @@ def main():
     nthn=""
     if pottxt != nthn:
         pot = int(pottxt)
-        caller = input("Amount you want to call:  ")
-        call = int(call)
+        call = input(int("Amount you want to call (whole num):  "))
+        if pot < 0 or call == 0 or call<0:
+            print("Pot has to be equal to or more than 0 and call has to be more than 0.")
+            return
+        equity, neededmin, expv = podds(pot, call, win , tie)
+        print("")
+        if expv > 0:
+            print("")
+        else:
+            print("")
 
 
 
