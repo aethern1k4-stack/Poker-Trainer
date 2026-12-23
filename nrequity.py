@@ -112,6 +112,11 @@ def requity(hole, boards, opponenet_range, opponents, trials=1000000):
             draws = draws + 1
     return wins/counted ,draws/counted, 1- (wins+draws)/counted
 
+def podds(pot, win , call, tie):
+    equity = win +tie/2
+    neededmin = call/ (pot+call)
+    expv = equity*(pot+call)-call
+    return equity, neededmin, expv
 
 def main():
     hole = cardinput("Your cards in the form Ah ks  :")
@@ -137,6 +142,15 @@ def main():
         win, tie ,lose = requity(hole, boards, opprange, opponents)
         print("(estimate)")
     print(f"Win: {win*100:.3f}%, Loss: {lose*100:.3f}%, Draw: {tie*100:.3f}% ")
+    potinptxt="Pot size including all bets. (Enter to skip odds.)"
+    pottxt=input(potinptxt)
+    nthn=""
+    if pottxt != nthn:
+        pot = int(pottxt)
+        caller = input("Amount you want to call:  ")
+        call = int(call)
+
+
 
 
 if __name__ == "__main__":
