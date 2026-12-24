@@ -152,11 +152,11 @@ def main():
             print("Pot has to be equal to or more than 0 and call has to be more than 0.")
             return
         equity, neededmin, expv = podds(pot, call, win , tie)
-        print("")
+        print(f"Profitable eq:  {equity*100:.2f} U need to call: {neededmin*100:.2f}")
         if expv > 0:
-            print("")
+            print(f"Calling gives you profit. {expv:.2f} EV on average.")
         else:
-            print("")
+            print(f"Calling loses you money. {expv:.2f} EV on average.")
 
 
 
