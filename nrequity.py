@@ -46,7 +46,7 @@ def exactq(hole ,boards, opp_range):
                 wins += 1
             if mine == theirc:
                 draws = draws +1
-    return wins/total, draws/total, 1 - (wins + draws), total
+    return wins/total, draws/total, 1 - (wins + draws)/total
 
 
 
@@ -147,11 +147,11 @@ def main():
     nthn=""
     if pottxt != nthn:
         pot = int(pottxt)
-        call = input(int("Amount you want to call (whole num):  "))
+        call = int(input("Amount you want to call (whole num):  "))
         if pot < 0 or call == 0 or call<0:
-            print("Pot has to be equal to or more than 0 and call has to be more than 0.")
+            print("Pot has to be equal to or more twhan 0 and call has to be more than 0.")
             return
-        equity, neededmin, expv = podds(pot, call, win , tie)
+        equity, neededmin, expv = podds(pot, win, call , tie)
         print(f"Profitable eq:  {equity*100:.2f} U need to call: {neededmin*100:.2f}")
         if expv > 0:
             print(f"Calling gives you profit. {expv:.2f} EV on average.")
