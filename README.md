@@ -5,7 +5,8 @@ This program is a tool where you input:
 - The Board Cards
 - Opponent Count
 - Percentage of high cards played
-
+- The Pot
+- Your bet
 
 
 
