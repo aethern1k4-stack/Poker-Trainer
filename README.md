@@ -40,7 +40,7 @@ cd makedoc
 ``` 
  
 ## Features 
-- _**This program is a tool where you input:**_ 
+_**This program is a tool where you input:**_ 
 - Your Cards
 - The Board Cards
 - Opponent Count
@@ -48,7 +48,7 @@ cd makedoc
 - The Pot
 - Your bet
  
-- _**It outputs:**_ 
+_**It outputs:**_ 
   - add sub features 1 
   - add sub features 2 
   - add sub features 3 
