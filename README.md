@@ -41,10 +41,17 @@ cd makedoc
  
 ## Features 
 - _**Feature list 1**_ 
-  - add sub features 1 
-  - add sub features 2 
-  - add sub features 3 
-  - add sub features 4 
+This program is a tool where you input:
+- Your Cards
+- The Board Cards
+- Opponent Count
+- Percentage of high cards played
+- The Pot
+- Your bet
+
+It outputs:
+- 
+
  
 - _**Feature list 2**_ 
   - add sub features 1 
