@@ -1,4 +1,4 @@
-<h1 style="font-size: 48px; font-family: 'Courier New''monospace; border-bottom: none; margin-bottom: -12px" align="center">Poker</h1> 
+<h1 style="font-size: 48px; font-family: 'Courier New''monospace; border-bottom: none; margin-bottom: -12px" align="center">Poker Equity / Odds Trainer</h1> 
  
 <div align="center">
     <i style="color: #000000aa; margin-bottom: 24px">Your Project Tagline Goes Here</i>
@@ -40,20 +40,15 @@ cd makedoc
 ``` 
  
 ## Features 
-- _**Feature list 1**_ 
-This program is a tool where you input:
+- _**This program is a tool where you input:**_ 
 - Your Cards
 - The Board Cards
 - Opponent Count
 - Percentage of high cards played
 - The Pot
 - Your bet
-
-It outputs:
-- 
-
  
-- _**Feature list 2**_ 
+- _**It outputs:**_ 
   - add sub features 1 
   - add sub features 2 
   - add sub features 3 

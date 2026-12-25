@@ -1,4 +1,0 @@
-Poker Equity/ Odds Finder/ 
-
-
-
