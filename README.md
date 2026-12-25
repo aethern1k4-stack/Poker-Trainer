@@ -13,8 +13,9 @@
 </div>
 
 ## About 
->This is a tool that can be used to estimate wether to call or fold how much to bet odds on winning and similiar outputs based on your hand the board cards what percentage of good (or bad) hands the opponents play, pot size, your existing bet. It then takes those values and runs a monte carlo simulation - one million times - it then out puts a chance off winning losing and similiar stats as a percentage. If no cards are on the board or only flop or only turn cards are on the board (first 3 or 4 or none) the program will outpput a quite accurate estimate of odds of winning and losing as well as what your bets should be. However, it becomes very accurate if all 5 board cards are out i.e the river card is also out and stastically if this was used to play poker you would make money i n the long run (I think). I should also mention this is illegal to use in casinos so don't try it in there :D.
- 
+>This is a tool that can be used to estimate wether to call or fold how much to bet odds on winning and similiar outputs based on your hand the board cards what percentage of good (or bad) hands the opponents play, pot size, your existing bet. It then takes those values and runs a monte carlo simulation - one million times - it then out puts a chance off winning losing and similiar stats as a percentage. If no cards are on the board or only flop or only turn cards are on the board (first 3 or 4 or none) the program will outpput a quite accurate estimate of odds of winning and losing as well as what your bets should be. However, it becomes very accurate if all 5 board cards are out i.e the river card is also out and stastically if this was used to play poker you would make money i n the long run (I think). I should also mention this is illegal to use in casinos so don't try it in there :D. Apart from that this tool should be fine to use anywhere a web frontend is yet to come so keep an eye out for that ig.
+
+
 ## Installation 
 <div style="height: 1px; width: 100%;"></div> 
  
@@ -22,7 +23,6 @@
  
 ``` 
 git clone https://github.com/aethern1k4-stack/Poker-Trainer.git 
-cd makedoc 
 ``` 
  
 1. <p style="color: #000000aa; margin-left: 4px;">Build the project using Build.sh present in the root dir.</p>
