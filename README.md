@@ -39,22 +39,34 @@ git clone https://github.com/aethern1k4-stack/Poker-Trainer.git
  
 ## Features 
 _**This program is a tool where you input:**_ 
-- Your Cards
-- The Board Cards
-- Opponent Count
-- Percentage of high cards played
-- The Pot
-- Your bet
+  - Your Cards
+  - The Board Cards
+  - Opponent Count
+  - Percentage of high cards played
+  - The Pot size
+  - Your bet
  
 _**It outputs:**_ 
-  - add sub features 1 
-  - add sub features 2 
-  - add sub features 3 
- 
-- feature 3 
-- feature 4 
-- feature 5 
- 
+  - Your odds of winning
+  - Your odds of losing
+  - Your odds of getting a draw (with another player)
+  - Wether calling/betting was profitable or not.
+  
+_**Things that cause it to stop:**_
+  - An impossible card (i.e "14s" or "km" or similiar)
+  - Cards are repeated
+  - Wrong number of board cards - 1, 2, or >5
+  - Currently it does this silently
+  - This is an issue ^
+
+_**Process that run**_
+  - Loads hands from ranking.json or builds it and saves it
+  - Building and saving ranking.json takes longer than just loading hands from it
+  - Runs monte carlo and finds exact values if the river card is present
+  - Or runs monte carlo and finds values when theres more uncertainties
+  - Monte carlo runds 1000000 runs btw js so you know u can change by change the numers in the function declaration
+  - Answer will change every time you run it because BUZZWORD -""ITS RANDOM""
+
 ## Usage 
 > <p style="color: #000000ba; margin-left: -4px;">Use to create documentation for your project with a single command.</p> 
  
