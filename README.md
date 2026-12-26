@@ -59,7 +59,7 @@ _**Things that cause it to stop:**_
   - Currently it does this silently
   - This is an issue ^
 
-_**Process that run**_
+_**Process that run:**_
   - Loads hands from ranking.json or builds it and saves it
   - Building and saving ranking.json takes longer than just loading hands from it
   - Runs monte carlo and finds exact values if the river card is present
