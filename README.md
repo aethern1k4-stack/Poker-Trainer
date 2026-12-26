@@ -31,7 +31,7 @@ git clone https://github.com/aethern1k4-stack/Poker-Trainer.git
 ./build.sh 
 ``` 
  
-1. <p style="color: #000000aa; margin-left: 4px;">Run the programme using the generated executable file in the test directory.</p>
+1. <p style="color: #000000aa; margin-left: 4px;">Run the file nrequity.py in terminal or editor.</p>
  
 ``` 
 ./test/makedoc.exe 
