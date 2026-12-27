@@ -168,12 +168,13 @@ def main():
     again()
 
 def again():
-    main()
-    againinput = againinput.upper()
-    if againinput == "Y":
-        print("Sure , lets run it back.")
+    x = againinput.upper()
+    print(x)
+
+    if x == "Y":
+        print("Sure , lets go.")
         main()
-    if againinput == "N":
+    if x == "N":
         print("Alr, cya nxt time.")
         return
 
