@@ -36,7 +36,8 @@ def cardinput(prompt):
     cards = []
     for word in text.split():
         if len(word) != 2 or word[0].upper() not in cardranks or word[1]not in "shdc":
-            print(word, "hallo")
+            print(word, "is not entered in the proper format - try again:")
+            main()
             return None
         cards.append(parse(word))
     return cards 
