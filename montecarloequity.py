@@ -45,11 +45,14 @@ def main():
     hole = cardinput("Your cards ( e.g. As Kh):  ")
     boards = cardinput("Board cards, or press Enter if none on za board:  ")
     if hole is None or boards is None:
+        print("You need to have two hole cards minimum.")
+        main()
         return
     opponents = int(input("How many opponents:  "))
     allcards = hole +boards
     if len(hole)!=2 or len (boards)>5 or len(set(allcards)) != len(allcards):
-        print("Check u have the right cards: 2 hole, 5 board with no repeats.")
+        print("Check u have the right cards: 2 hole, only 5 board cards with no repeats.")
+        main()
         return
     win, tie, lose = montequity(hole, boards, opponents, trials = 200000)
     print(f"Win: {win*100:.1f}%  Draw: {tie*100:.1f}%  Loss: {lose*100:.1f}%")

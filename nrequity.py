@@ -127,10 +127,16 @@ def main():
     percent =float(input("Players on play the top ____% of hands  :"))
     allcards =hole +boards
     if len (hole) != 2:
+        print("Only two hole cards allowed bruh.")
+        main()
         return
     if len(boards) > 5 or len(boards )< 0 or len(boards) == 1 or len(boards) == 2:
+        print("Make sure the board cards are either 0, 3, 4, or 5 cards only.")
+        main()
         return
     if len(set(allcards)) != len(allcards):
+        print("Make sure theres no repeated cards at all.")
+        main()
         return
     print("ranking da hands pls wait.")
     ranking = loadr()
@@ -150,6 +156,7 @@ def main():
         call = int(input("Amount you want to call (whole num):  "))
         if pot < 0 or call == 0 or call<0:
             print("Pot has to be equal to or more twhan 0 and call has to be more than 0.")
+            main()
             return
         equity, neededmin, expv = podds(pot, win, call , tie)
         print(f"Profitable eq:  {equity*100:.2f} U need to call: {neededmin*100:.2f}")
@@ -158,8 +165,10 @@ def main():
         else:
             print(f"Calling loses you money. {expv:.2f} EV on average.")
 
-
+def again():
+    againinput=input("Do you want to go again? [Y] ")
 
 
 if __name__ == "__main__":
     main()
+
