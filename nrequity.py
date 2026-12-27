@@ -164,10 +164,11 @@ def main():
             print(f"Calling gives you profit. {expv:.2f} EV on average.")
         else:
             print(f"Calling loses you money. {expv:.2f} EV on average.")
+    againinput = input("Do you want to go again?  [Y]/[N]:  ")
+    again()
 
 def again():
     main()
-    againinput=input("Do you want to go? [Y]/[N]:  ")
     againinput = againinput.upper()
     if againinput == "Y":
         print("Sure , lets run it back.")
@@ -178,5 +179,6 @@ def again():
 
 
 if __name__ == "__main__":
+    againinput=input("Do you want to start the program? [Y]/[N]:  ")
     again()
 
