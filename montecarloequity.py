@@ -32,15 +32,18 @@ def montequity(hole,boards,opponents,trials=100000):
 
 
 def cardinput(prompt):
-    text=input(prompt).lower()
-    cards = []
-    for word in text.split():
-        if len(word) != 2 or word[0].upper() not in cardranks or word[1]not in "shdc":
-            print(word, "is not entered in the proper format - try again:")
-            main()
-            return None
-        cards.append(parse(word))
-    return cards 
+    while True:
+        text=input(prompt).lower()
+        cards = []
+        ok = True
+        for word in text.split():
+            if len(word) != 2 or word[0].upper() not in cardranks or word[1]not in "shdc":
+                print(word, "is not entered in the proper format - try again:")
+                ok =False
+                break
+            cards.append(parse(word))
+        if ok:
+            return cards 
 
 def main():
     hole = cardinput("Your cards ( e.g. As Kh):  ")
