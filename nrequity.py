@@ -165,6 +165,7 @@ def main():
         else:
             print(f"Calling loses you money. {expv:.2f} EV on average.")
     againinput = input("Do you want to go again?  [Y]/[N]:  ")
+    return againinput
     again()
 
 def again():
