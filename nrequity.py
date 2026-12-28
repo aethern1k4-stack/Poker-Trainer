@@ -120,8 +120,6 @@ def podds(pot, win , call, tie):
 def main():
     hole = cardinput("Your cards in the form Ah ks  :")
     boards= cardinput("Enter your board cards or enter if 0  :")
-    if hole is None or boards is None:
-        return
     opponents = int(input("How many opponents  :"))
     percent =float(input("Players on play the top ____% of hands  :"))
     allcards =hole +boards
@@ -136,6 +134,8 @@ def main():
     if len(set(allcards)) != len(allcards):
         print("Make sure theres no repeated cards at all.")
         main()
+        return
+    if hole is None or boards is None:
         return
     print("ranking da hands pls wait.")
     ranking = loadr()

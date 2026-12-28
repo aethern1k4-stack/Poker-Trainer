@@ -86,8 +86,9 @@ Select the type of project from above (default = 0):
  
 Creates the documentation for the specified directory and project. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec eu nisl ultrices, semper augue non, ultricies massa. Sed vitae nunc non ipsum rutrum gravida id at eros. 
  
-## Example 
-DLorem ipsum dolor sit amet, consectetur **adipiscing** elit. 
+## Examples of Tool in use --> 
+**Terminal use of file when correct values are entered into the inouts and when the file is exited at the end of use.**
+Below you can also see the monte carlo results outputted as well it evaluating bet and call and eq output. 
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px"> 
 <img src="https://placehold.co/600x400" style="height: 20vw; width: 32vw;"/> 
 <img src="https://placehold.co/600x400" style="height: 20vw; width: 32vw;"/> 
