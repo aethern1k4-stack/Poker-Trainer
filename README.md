@@ -1,4 +1,3 @@
-<img width="472" height="382" alt="RepeatedIncorrectEntryWithReplay" src="https://github.com/user-attachments/assets/525f53c0-3cac-4010-b914-db99d8d9c674" />
 <h1 style="font-size: 48px; font-family: 'Courier New''monospace; border-bottom: none; margin-bottom: -12px" align="center">Poker Equity / Odds Trainer</h1> 
  
 <div align="center">
