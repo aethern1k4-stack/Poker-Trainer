@@ -77,10 +77,7 @@ Type this in terminal after entring the location of the .exe file. However, I re
 ``` 
  
 ``` 
-default:  0 
-website:  1 
-game:     2 
-cli:      3 
+
 hardware: 4 
 Select the type of project from above (default = 0): 
 ``` 
