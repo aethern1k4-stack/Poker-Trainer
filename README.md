@@ -72,8 +72,8 @@ _**Processes that run:**_
 > <p style="color: #000000ba; margin-left: -4px;">Below are the steps in and how the tool loads. You can do this via terminal or double clicking the PokerEquity.exe file after downloading it. Only windows for now.</p> 
  
 ``` 
->> ./makedoc.exe 
-Enter the path to the project you want to make doc for: 
+>> .\test\pokerequity.exe
+Type this in terminal after entring the location of the .exe file. However, I reccomend that for the easiset method possible just lcick on the pokerequity.exe file instead and it wall take you to terminal.
 ``` 
  
 ``` 
