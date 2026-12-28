@@ -69,4 +69,4 @@ if __name__ == "__main__":
 #takes 2 seconds to do 10000 iterations
 #takes 20 seconds to do 100000 iterations
 #takes undefinably long for 1000000 iterations i didnt count
-#all above measures are approximate
+#all above measures are approximate and of the old slow algo
