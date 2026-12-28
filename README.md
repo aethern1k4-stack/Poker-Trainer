@@ -23,21 +23,19 @@
  
 ``` 
 git clone https://github.com/aethern1k4-stack/Poker-Trainer.git 
-
 ``` 
 
 2. <p style="color: #000000aa; margin-left: 4px;">Go to project cloned folder.</p>
  
 ``` 
 cd Poker-Trainer
-
 ``` 
+<p style="color: #000000aa; margin-left: 4px;">If your repo cloned to a different location enter the path of that location instead of Poker-Trainer e.g. cd </p>
  
 3. <p style="color: #000000aa; margin-left: 4px;">Run the tool file in orginal terminal or editor terminal.</p>
  
 ``` 
-./PokerTrainer.exe
-
+./pokerequity.exe
 ``` 
  
 ## Features 
@@ -71,10 +69,10 @@ _**Processes that run:**_
   - Answer will change every time you run it because BUZZWORD -""ITS RANDOM""
 
 ## Usage 
-> <p style="color: #000000ba; margin-left: -4px;">Use to create documentation for your project with a single command.</p> 
+> <p style="color: #000000ba; margin-left: -4px;">Below are the steps in and how the tool loads. You can do this via terminal or double clicking the PokerEquity.exe file after downloading it. Only windows for now.</p> 
  
 ``` 
->> ./test/makedoc.exe 
+>> ./makedoc.exe 
 Enter the path to the project you want to make doc for: 
 ``` 
  
