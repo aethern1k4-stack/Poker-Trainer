@@ -7,7 +7,6 @@ from pathlib import Path
 
 RFile=Path(__file__).with_name("ranking.json")
 
-
 def handcalss(combo):
     (r1, s1),(r2, s2) =combo
     return(max(r1, r2), min(r1,r2), s1 ==s2)
