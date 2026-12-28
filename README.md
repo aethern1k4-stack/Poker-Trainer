@@ -1,3 +1,4 @@
+<img width="472" height="382" alt="RepeatedIncorrectEntryWithReplay" src="https://github.com/user-attachments/assets/525f53c0-3cac-4010-b914-db99d8d9c674" />
 <h1 style="font-size: 48px; font-family: 'Courier New''monospace; border-bottom: none; margin-bottom: -12px" align="center">Poker Equity / Odds Trainer</h1> 
  
 <div align="center">
@@ -90,9 +91,9 @@ Creates the documentation for the specified directory and project. Lorem ipsum d
 **Terminal use of file when correct values are entered into the inouts and when the file is exited at the end of use.**
 Below you can also see the monte carlo results outputted as well it evaluating bet and call and eq output. 
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px"> 
-<img src="https://placehold.co/600x400" style="height: 20vw; width: 32vw;"/> 
-<img src="https://placehold.co/600x400" style="height: 20vw; width: 32vw;"/> 
- 
+<img width="435" height="226" alt="PassWithExit" src="https://github.com/user-attachments/assets/146ee78a-bf68-493c-9921-16e01c2a509f" />
+<img width="472" height="382" alt="RepeatedIncorrectEntryWithReplay" src="https://github.com/user-attachments/assets/895aad35-4fb3-4e23-91d7-2c8cb34a1ba8" />
+
 ## Workflow 
 > This shows on what goes on under the hood of the project. 
 <br /> 
