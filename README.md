@@ -23,19 +23,21 @@
  
 ``` 
 git clone https://github.com/aethern1k4-stack/Poker-Trainer.git 
-cd Poker-Trainer
+
 ``` 
 
-1. <p style="color: #000000aa; margin-left: 4px;">Build the project using Build.sh present in the root dir.</p>
+2. <p style="color: #000000aa; margin-left: 4px;">Go to project cloned folder.</p>
  
 ``` 
-./build.sh 
+cd Poker-Trainer
+
 ``` 
  
-1. <p style="color: #000000aa; margin-left: 4px;">Run the file nrequity.py in terminal or editor.</p>
+3. <p style="color: #000000aa; margin-left: 4px;">Run the tool file in orginal terminal or editor terminal.</p>
  
 ``` 
-./test/makedoc.exe 
+./PokerTrainer.exe
+
 ``` 
  
 ## Features 
