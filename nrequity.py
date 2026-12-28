@@ -6,11 +6,11 @@ from montecarloequity import fulldeck ,cardinput
 import json
 from pathlib import Path
 
-if getattr(sys, "Frozen", False):
+if getattr(sys, "frozen", False):
     base = Path(sys.executable).parent
 else:
     base = Path(__file__).parent
-Rfile = base / "ranking.json"
+RFile = base / "ranking.json"
 
 def handcalss(combo):
     (r1, s1),(r2, s2) =combo
