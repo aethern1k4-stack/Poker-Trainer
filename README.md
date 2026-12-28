@@ -23,6 +23,7 @@
  
 ``` 
 git clone https://github.com/aethern1k4-stack/Poker-Trainer.git 
+cd Poker-Trainer
 ``` 
 
 1. <p style="color: #000000aa; margin-left: 4px;">Build the project using Build.sh present in the root dir.</p>
