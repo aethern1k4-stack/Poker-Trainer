@@ -120,14 +120,14 @@ flowchart TD
 sequenceDiagram
     participant evaluato.py
     participant lookup.py
-    participant montecarloequi.py
+    participant montecarloequit.py
     participant nrequity.py
-    dotcom->>iframe: loads html w/ iframe url
-    iframe->>viewscreen: request template
-    viewscreen->>iframe: html & javascript
-    iframe->>dotcom: iframe ready
-    dotcom->>iframe: set mermaid data on iframe
-    iframe->>iframe: render mermaid
+    evaluato.py->>lookup.py: loads lookup tables
+    evaluato.py->>montecarloequity.py: fetches deck and card input
+    montercarloequity.py->>nrequity.py: feeds card and deck inputs into main fast algo
+    nrequity.py<<->>ranking.json: creates and transfers hand rankings
+    nrequity.py->>pokerequity.exe: bundles all files into .exe
+    lookup.py->>nrequity.py: uses lookup table in fast algorithm
 ```
  
 ## License 
