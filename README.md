@@ -118,10 +118,6 @@ flowchart TD
 
 ```mermaid
 sequenceDiagram
-    participant evaluato.py
-    participant lookup.py
-    participant montecarloequit.py
-    participant nrequity.py
     evaluato.py->>lookup.py: loads lookup tables
     evaluato.py->>montecarloequity.py: fetches deck and card input
     montercarloequity.py->>nrequity.py: feeds card and deck inputs into main fast algo
