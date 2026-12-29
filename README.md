@@ -92,16 +92,18 @@ Below you can also see the monte carlo results outputted as well it evaluating b
 <img width="472" height="382" alt="RepeatedIncorrectEntryWithReplay" src="https://github.com/user-attachments/assets/895aad35-4fb3-4e23-91d7-2c8cb34a1ba8" />
 
 ## Workflow 
-> This shows on what goes on under the hood of the project. 
+> This shows on what goes on under the hood per single run. 
 <br /> 
  
 ```mermaid 
-flowchart TD 
-  A[Start] --> B{Is valid?} 
+flowchart TD
+  A["<b>Start</b>"] --> B["<b>Request + Check Inputs.</b><br>cards, board, opponents, range</br>"] 
   B --> |Yes| C[Process data] 
   B --> |No| D[Log error] 
   C --> E[End] 
-D --> E 
+  D --> E 
+
+  style A fill:#4635e6,stroke:#1db381,width:3px,color:#ffffff
  
   P[Start] --> Q{Is valid?} 
   Q --> |Yes| R[Process data] 
