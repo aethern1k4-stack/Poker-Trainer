@@ -81,15 +81,17 @@ Type this in terminal after entring the location of the .exe file. However, I re
 hardware: 4 
 Select the type of project from above (default = 0): 
 ``` 
- 
-Creates the documentation for the specified directory and project. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec eu nisl ultrices, semper augue non, ultricies massa. Sed vitae nunc non ipsum rutrum gravida id at eros. 
- 
+
+
+
 ## Examples of Tool in use --> 
 **Terminal use of file when correct values are entered into the inouts and when the file is exited at the end of use.**
 Below you can also see the monte carlo results outputted as well it evaluating bet and call and eq output. 
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px"> 
 <img width="435" height="226" alt="PassWithExit" src="https://github.com/user-attachments/assets/146ee78a-bf68-493c-9921-16e01c2a509f" />
 <img width="472" height="382" alt="RepeatedIncorrectEntryWithReplay" src="https://github.com/user-attachments/assets/895aad35-4fb3-4e23-91d7-2c8cb34a1ba8" />
+
+
 
 ## Workflow 
 > This shows on what goes on under the hood per single run. 
@@ -112,11 +114,25 @@ flowchart TD
  
   P[Start] --> Q{Is valid?} 
   Q --> |Yes| R[Process data] 
-``` 
+```
+
+```mermaid
+sequenceDiagram
+    participant evaluato.py
+    participant lookup.py
+    participant montecarloequi.py
+    participant nrequity.py
+    dotcom->>iframe: loads html w/ iframe url
+    iframe->>viewscreen: request template
+    viewscreen->>iframe: html & javascript
+    iframe->>dotcom: iframe ready
+    dotcom->>iframe: set mermaid data on iframe
+    iframe->>iframe: render mermaid
+```
  
 ## License 
 This is free software: you can redistribute it and/or modify it under the terms of the **MIT** License. A copy of this license is provided in `LICENSE.md`. 
 
 AI usage statement: AI was not fundamentally used to code this and was used as part of VSCODEs suggestive and autocorrect software. I am a beginner and the only other way AI   was used was to find websites that have a load of code tutorials and exampoles of styles in use and so on the ai was used to find the links, eveything opther than this was done by me. (same as all my other software projs.)
 
-Allcommits staged thru VScode.
+All commits staged thru VScode.
