@@ -103,7 +103,7 @@ flowchart TD
   C --> E[End] 
   D --> E 
 
-  style A fill:#4635e6,stroke:#1db381,width:3px,color:#ffffff
+  style A fill:#4635e6,stroke:#1db381,color:#ffffff
  
   P[Start] --> Q{Is valid?} 
   Q --> |Yes| R[Process data] 
