@@ -97,25 +97,6 @@ Below you can also see the monte carlo results outputted as well it evaluating b
 > This shows on what goes on under the hood per single run. 
 <br /> 
  
-```mermaid 
-flowchart TD
-  A["<b>Start</b>"] --> B["<b>Request + Check Inputs.</b><br>cards, board, opponents, range</br>"] 
-  B --> |Yes| C[Process data] 
-  B --> |No| D[Log error] 
-  C --> E[End] 
-  D --> E 
-  E --> F
-  style A fill:#4635e6,stroke:#1db381,color:#000000
-  style B fill:#4635e6,stroke:,color:#000000
-  style C fill:#4635e6,stroke:,color:#000000
-  style D fill:#4635e6,stroke:,color:#000000
-  style E fill:#4635e6,stroke:,color:#000000
-  style F fill:#4635e6,stroke:,color:#000000
- 
-  P[Start] --> Q{Is valid?} 
-  Q --> |Yes| R[Process data] 
-```
-
 ```mermaid
 sequenceDiagram
     evaluato.py->>lookup.py: loads lookup tables
@@ -124,7 +105,7 @@ sequenceDiagram
     nrequity.py<<->>ranking.json: creates and transfers hand rankings
     nrequity.py->>pokerequity.exe: bundles all files into .exe
     lookup.py->>nrequity.py: uses lookup table in fast algorithm
-```
+``` 
  
 ## License 
 This is free software: you can redistribute it and/or modify it under the terms of the **MIT** License. A copy of this license is provided in `LICENSE.md`. 
