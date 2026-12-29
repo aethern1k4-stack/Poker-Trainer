@@ -102,21 +102,20 @@ flowchart TD
   B --> |No| D[Log error] 
   C --> E[End] 
   D --> E 
-
+  E --> F
   style A fill:#4635e6,stroke:#1db381,color:#000000
-  style B fill:#4635e6
-  style C fill:#4635e6
-  style D fill:#4635e6
-  style E fill:#4635e6
-  style F fill:#4635e6
+  style B fill:#4635e6,stroke:,color:#000000
+  style C fill:#4635e6,stroke:,color:#000000
+  style D fill:#4635e6,stroke:,color:#000000
+  style E fill:#4635e6,stroke:,color:#000000
+  style F fill:#4635e6,stroke:,color:#000000
  
   P[Start] --> Q{Is valid?} 
   Q --> |Yes| R[Process data] 
 ``` 
  
 ## License 
-This is free software: you can redistribute it and/or modify it under the terms of the **"some"-clause** License. A copy of this license is provided in `LICENSE.txt`. 
- 
+This is free software: you can redistribute it and/or modify it under the terms of the **MIT** License. A copy of this license is provided in `LICENSE.md`. 
 
 AI usage statement: AI was not fundamentally used to code this and was used as part of VSCODEs suggestive and autocorrect software. I am a beginner and the only other way AI   was used was to find websites that have a load of code tutorials and exampoles of styles in use and so on the ai was used to find the links, eveything opther than this was done by me. (same as all my other software projs.)
 
