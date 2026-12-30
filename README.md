@@ -16,6 +16,26 @@
 >This is a tool that can be used to estimate wether to call or fold how much to bet odds on winning and similiar outputs based on your hand the board cards what percentage of good (or bad) hands the opponents play, pot size, your existing bet. It then takes those values and runs a monte carlo simulation - one million times - it then out puts a chance off winning losing and similiar stats as a percentage. If no cards are on the board or only flop or only turn cards are on the board (first 3 or 4 or none) the program will outpput a quite accurate estimate of odds of winning and losing as well as what your bets should be. However, it becomes very accurate if all 5 board cards are out i.e the river card is also out and stastically if this was used to play poker you would make money i n the long run (I think). I should also mention this is illegal to use in casinos so don't try it in there :D. Apart from that this tool should be fine to use anywhere a web frontend is yet to come so keep an eye out for that ig.
 
 
+## Simple / Basic Installation
+
+1. Download just the pokerequity.exe from this repository. This is the lighter shade file shown below called pokerequity.exe.
+
+![alt text](image.png)
+
+
+2. Next go to the location you downloaded it to - this could be your dowloads folder or wherever your files normally are set to download (for me i have it downloaded in the folder below).
+
+![alt text](image-1.png)
+
+
+3. Double click the program file and a menu should open - see below.
+
+![alt text](image-2.png)
+
+4. From then on just follow instructions given :p- simple as.
+
+
+
 ## Installation 
 <div style="height: 1px; width: 100%;"></div> 
  
@@ -35,7 +55,7 @@ cd Poker-Trainer
 3. <p style="color: #000000aa; margin-left: 4px;">Run the tool file in orginal terminal or editor terminal.</p>
  
 ``` 
-./pokerequity.exe
+.\test\pokerequity.exe
 ``` 
  
 ## Features 
@@ -78,9 +98,7 @@ Type this in terminal after entring the location of the .exe file. However, I re
  
 ``` 
 Just follow the intructions given by the program one - by - one. Its quite simple.
-
 ``` 
-
 
 
 ## Examples of Tool in use --> 
@@ -89,7 +107,6 @@ Below you can also see the monte carlo results outputted as well it evaluating b
 <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px"> 
 <img width="435" height="226" alt="PassWithExit" src="https://github.com/user-attachments/assets/146ee78a-bf68-493c-9921-16e01c2a509f" />
 <img width="472" height="382" alt="RepeatedIncorrectEntryWithReplay" src="https://github.com/user-attachments/assets/895aad35-4fb3-4e23-91d7-2c8cb34a1ba8" />
-
 
 
 ## Workflow 
