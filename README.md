@@ -30,7 +30,7 @@
 
 3. Double click the program file and a menu should open - see below.
 
-![alt text](image-2.png)
+![alt text](image-2.png) 
 
 4. From then on just follow instructions given :p- simple as.
 
