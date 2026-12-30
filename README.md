@@ -1,15 +1,13 @@
 <h1 style="font-size: 48px; font-family: 'Courier New''monospace; border-bottom: none; margin-bottom: -12px" align="center">Poker Equity / Odds Trainer</h1> 
  
 <div align="center">
-    <i style="color: #000000aa; margin-bottom: 24px">Your Project Tagline Goes Here</i>
     <p>
-        <a href="YOUR_VERSION_URL"><img src="https://img.shields.io/badge/version-0.0.1-blue?style=flat-square" alt="Version"></a>
-        <a href="YOUR_LICENSE_URL"><img src="https://img.shields.io/badge/license-LICENSE-green?style=flat-square" alt="License"></a>
-        <a href="YOUR_BUILD_URL"><img src="https://img.shields.io/badge/build-passing-brightgreen?style=flat-square" alt="Build Status"></a>
-        <a href="YOUR_DOWNLOADS_URL"><img src="https://img.shields.io/badge/downloads-0%2B-orange?style=flat-square" alt="Downloads"></a>
+        <a href="https://github.com/aethern1k4-stack/Poker-Trainer/releases/latest"><img src="https://img.shields.io/badge/version-0.0.1-blue?style=flat-square" alt="Version"></a>
+        <a href="https://github.com/aethern1k4-stack/Poker-Trainer/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-LICENSE-green?style=flat-square" alt="License"></a>
+        <a href="https://github.com/aethern1k4-stack/Poker-Trainer/releases"><img src="https://img.shields.io/badge/downloads-0%2B-orange?style=flat-square" alt="Downloads"></a>
     </p>
     <p style="margin-top: -12px">
-        <a href="https://google.com">Documentation</a> · <a href="https://google.com">Live Demo</a> · <a href="https://google.com">Report Bug</a>n    </p>
+        <a href="https://github.com/aethern1k4-stack/Poker-Trainer/#readme">Documentation</a> · <a href="https://github.com/aethern1k4-stack/Poker-Trainer/releases/latest">Live Demo</a> · <a href="https://github.com/aethern1k4-stack/Poker-Trainer/issues">Report Bug</a>    </p>
 </div>
 
 ## About 
